@@ -20,6 +20,14 @@ class Persentasi extends Model
             'status_pekerjaan',
             'persentase',
             'keterangan',
+            'task_name',
+            'pic',
+            'activity_detail',
+            'bl_start',
+            'bl_finish',
+            'actual_start',
+            'duration',
+            'unit'
           ];
           public function workorder()
           {
